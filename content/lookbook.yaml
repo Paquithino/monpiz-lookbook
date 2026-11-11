@@ -73,7 +73,7 @@ sections:
         specs:
           - {label: Costruzione, value: Cucitura a vista}
           - {label: Suola, value: Vibram}
-          - {label: Taglie, value: 35 — 42}
+          - {label: Taglie, value: 36 — 42}
         materials:
           - name: Pelle martellata
             image: images/texture/pelle-martellata/pelle-martellata-nera.webp
@@ -90,7 +90,7 @@ sections:
               l'intensità del colore.
             specs:
               - {label: Incluso, value: Doppio laccio}
-            sizes: 35–42
+            sizes: 36–42
             # Al massimo due varianti per pagina. Senza `image` compare il segnaposto.
             variants:
               - color: Bianco
@@ -108,7 +108,7 @@ sections:
             specs:
               - {label: Incluso, value: Doppio laccio}
               - {label: Incluso, value: Grasso naturale}  
-            sizes: 35–42
+            sizes: 36–42
             variants:
               - color: Testa di moro 
                 image: images/products/Cortina_Donna_Dakar_Testa_di_moro_spaiate.webp 
@@ -125,7 +125,7 @@ sections:
              caldo e raffinato.
             specs:
               - {label: Incluso, value: Doppio laccio}
-            sizes: 35–42
+            sizes: 36–42
             variants:
               - color: Aneto
                 image: images/products/Cortina_Donna_Aneto_spaiate.webp
@@ -171,7 +171,7 @@ sections:
               l'intensità del colore.
             specs:
               - {label: Incluso, value: Doppio laccio}
-            sizes: 35–42
+            sizes: 36–42
             variants:
               - color: Bianco 
                 image: images/products/Falcade_Donna_Pelle_martellata_bianca_spaiate.webp  
@@ -204,7 +204,7 @@ sections:
              caldo e raffinato.
             specs:
               - {label: Incluso, value: Doppio laccio}
-            sizes: 35–42
+            sizes: 36–42
             variants:
               - color: Saraceno
                 image: images/products/Falcade_Donna_Saraceno_Spaiate.webp
@@ -227,7 +227,7 @@ sections:
             description: Pelle cavallino, texture ricercata e carattere deciso.
             specs:
               - {label: Incluso, value: Doppio laccio}
-            sizes: 35–42
+            sizes: 36–42
             variants:
               - color: Bianco Nera
                 image: images/products/Falcade_Donna_Cavallino_Bianco_nera_Spaiate.webp
@@ -238,7 +238,7 @@ sections:
             description: Pelle cavallino, texture ricercata e carattere deciso.
             specs:
               - {label: Incluso, value: Doppio laccio}
-            sizes: 35–42
+            sizes: 36–42
             variants:
               - color: Moka 
                 image: images/products/Falcade_Donna_Cavvalino_moka_Spaiate.webp
@@ -270,7 +270,7 @@ sections:
               proprio stile dal camouflage al moka, fino al bianco e nero.
             specs:
               - {label: Incluso, value: Doppio laccio}
-            sizes: 35–42
+            sizes: 36–42
             variants:
               - color: Bianco Testa di Moro 
                 image: images/products/Lagazuoi_Donna_Suede_Cavallino_Spaiate.webp
@@ -302,7 +302,7 @@ sections:
              oppure bianco e nero, per un contrasto più deciso.
             specs:
               - {label: Incluso, value: Doppio laccio}
-            sizes: 35–42
+            sizes: 36–42
             variants:
               - color: Moka 
                 image: images/products/Ortisei_Donna_Cavallino_Pelle_Moka_Spaiate.webp        
@@ -318,8 +318,8 @@ sections:
           da un'idea tecnica e la veste di un gusto fashion, senza rinunciare
           alla comodità.
         specs:
-          - {label: Taglie, value: 35–42}
-        #sizes: 35–42
+          - {label: Taglie, value: 36–42}
+        #sizes: 36–42
         image: images/products/Orma_Zoom_punta.webp
         materials:
           - name: Cavallino 
@@ -339,8 +339,8 @@ sections:
          elastiche laterali che lo rendono comodo da infilare, su una suola
          Vibram.
         specs:
-          - {label: Taglie, value: 35–42}
-        #sizes: 35–42
+          - {label: Taglie, value: 36–42}
+        #sizes: 36–42
         image: images/products/Urban_Donna_cavallino.webp
         materials:
           - name: Cavallino 
@@ -358,8 +358,8 @@ sections:
           porta il cavallino e la suola Vibram fuori da ogni schema, con una zip
           laterale per una calzata comoda e immediata.
         specs:
-          - {label: Taglie, value: 35–42}
-        #sizes: 35–42
+          - {label: Taglie, value: 36–42}
+        #sizes: 36–42
         image: images/products/Anfibio_Donna_Cavallino_Bianco_nero_Spaiate.webp
         materials:
           - name: Cavallino 
@@ -711,7 +711,7 @@ retailers:
    source: retailers.yaml
    map:
      labels:
-       - {name: Bolzano, at: [46.50, 11.35]}
+       - {name: Bolzano, at: [46.50, 11.36]}
        - {name: Trento, at: [46.07, 11.12]}
        - {name: Cortina, at: [46.54, 12.14]}
        - {name: Belluno, at: [46.14, 12.22]}
