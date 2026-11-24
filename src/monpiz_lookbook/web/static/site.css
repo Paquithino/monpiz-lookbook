@@ -31,7 +31,16 @@ ol, ul { list-style: none; }
 }
 
 /* --- the pages ------------------------------------------------------------------------------ */
-.book { display: flex; flex-direction: column; align-items: center; gap: var(--gap); padding-bottom: 6rem; outline: none; }
+/* Footer of the digital edition (not in print): on the green, under the last page, above the dock. */
+.footer {
+  width: min(100%, var(--sheet)); margin: 0 auto;
+  padding: 0 var(--pad) calc(6.5rem + env(safe-area-inset-bottom));
+}
+.footer p {
+  margin: 0; padding-top: 1.4rem; border-top: 1px solid rgb(255 255 255 / 0.18);
+  font-size: 0.8rem; letter-spacing: 0.02em; color: rgb(255 255 255 / 0.72);
+}
+.book { display: flex; flex-direction: column; align-items: center; gap: var(--gap); padding-bottom: 2.5rem; outline: none; }
 .page { width: min(100%, var(--sheet)); scroll-margin-top: 0; } /* 100%: no sideways scroll under a desktop scrollbar */
 .sheet {
   position: relative;
@@ -305,7 +314,6 @@ ol, ul { list-style: none; }
 .contact--instagram a { background: var(--accent); border-color: var(--accent); color: var(--paper); justify-content: center; padding: 1rem; }
 .contact--instagram svg, .contact--instagram .contact__label { color: var(--paper); }
 .contact--instagram a:hover { background: var(--ink); border-color: var(--ink); }
-.closing__legal { margin-top: 1.6rem; font-size: 0.75rem; color: var(--faint); }
 
 
 /* --- controls -------------------------------------------------------------------------------- */

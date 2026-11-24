@@ -48,8 +48,8 @@ keep:
   # Marchio, taglie, città e regioni
   - Pedule urban fashion
   - Made in Montebelluna Italy
-  - 35 — 42
-  - 35–42
+  - 36 — 42
+  - 36–42
   - 36–43
   - 40–46
   - 40-46
@@ -59,6 +59,7 @@ keep:
   - Udine
   - Trieste
   - Sondrio
+  - Livigno
   - Piacenza
   - Veneto
   - Trentino-Alto Adige
@@ -238,10 +239,10 @@ translations:
   # Rivenditori #####################################################################################
   - it: Dove trovarci
     en: Where to find us
-  - it: Una rete di 30 negozi.
-    en: A network of 30 stores
-  - it: Una rete di 30 negozi
-    en: A network of 30 stores
+  - it: Una rete di 31 negozi.
+    en: A network of 31 stores
+  - it: Una rete di 31 negozi
+    en: A network of 31 stores
   - it: Scopri i nostri rivenditori autorizzati.
     en: Discover our authorised retailers.
   - it: "I nostri rivenditori autorizzati, regione per regione."

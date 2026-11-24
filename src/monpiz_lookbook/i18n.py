@@ -70,6 +70,7 @@ UI: dict[str, dict[str, str]] = {
         "Mappa": "Map",
         "(segue)": "(cont.)",
         "Acquista online": "Shop online",
+        "Tutti i diritti riservati": "All rights reserved",
         "(in foto)": "(pictured)",
     }
 }

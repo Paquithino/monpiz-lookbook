@@ -54,6 +54,10 @@
 {% endfor %}
 </main>
 
+<footer class="footer">
+  <p>© {{ year }} {{ lb.meta.author }} · Made in Italy · {{ _("Tutti i diritti riservati") }}</p>
+</footer>
+
 <nav class="dock" aria-label="{{ _("Pagine") }}">
   <button type="button" class="dock__turn" data-prev aria-label="{{ _("Pagina precedente") }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg></button>
   <button type="button" class="dock__count" data-overview-toggle aria-expanded="false" aria-controls="overview">

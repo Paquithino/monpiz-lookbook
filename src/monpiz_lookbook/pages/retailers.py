@@ -45,7 +45,6 @@ HEAD_TO_FIRST = 18.0
 LINE_PITCH = 12.2
 REGION_GAP = 16.0
 DASH = " — "
-CONTINUED = " (segue)"
 
 
 @dataclass(frozen=True, slots=True)
@@ -112,7 +111,7 @@ def paginate(retailers: Retailers, theme: Theme) -> list[list[Line]]:
 
     for region in retailers.regions:
         header_due = True
-        for index, store in enumerate(region.stores):
+        for store in region.stores:
             lines = _store_lines(store, theme)
             needed = len(lines) * LINE_PITCH + (HEAD_TO_FIRST if header_due else 0.0)
             if y + needed > LIST_BOTTOM:
@@ -121,8 +120,7 @@ def paginate(retailers: Retailers, theme: Theme) -> list[list[Line]]:
                 next_column()
                 header_due = True
             if header_due:
-                name = region.region + (" " + tr(CONTINUED.strip()) if index else "")
-                pages[-1].append(Line(name, x(), y, head=True))
+                pages[-1].append(Line(region.region, x(), y, head=True))  # repeated as is, no "(segue)"
                 y += HEAD_TO_FIRST
                 header_due = False
             for number, text in enumerate(lines):

@@ -705,7 +705,7 @@ sections:
 #RIVENDITORI ##########################################################################################
 retailers:
    eyebrow: Dove trovarci
-   title: Una rete di 30 negozi.
+   title: Una rete di 31 negozi.
    intro: >-
     Scopri i nostri rivenditori autorizzati.
    source: retailers.yaml
@@ -719,6 +719,7 @@ retailers:
        - {name: Udine, at: [46.06, 13.23]}
        - {name: Trieste, at: [45.65, 13.78]}
        - {name: Sondrio, at: [46.17, 9.87]}
+       - {name: Livigno, at: [46.54, 10.14]}
        - {name: Piacenza, at: [45.05, 9.69]}
 
 closing:

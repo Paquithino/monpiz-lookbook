@@ -7,7 +7,6 @@ import pytest
 from monpiz_lookbook.fonts import register_fonts
 from monpiz_lookbook.models import Region, Retailers, Store
 from monpiz_lookbook.pages.retailers import (
-    CONTINUED,
     LIST_BOTTOM,
     Line,
     has_map,
@@ -57,12 +56,11 @@ def test_a_long_list_flows_onto_a_further_page() -> None:
     assert len(_store_lines(pages)) == 120
 
 
-def test_a_region_broken_over_columns_repeats_its_header_as_continued() -> None:
+def test_a_region_broken_over_columns_repeats_its_header_unchanged() -> None:
     pages = paginate(_retailers(40), default_theme())
     headers = [line for page in pages for line in page if line.head]
     assert len(headers) > 1
-    assert not headers[0].text.endswith(CONTINUED)
-    assert all(header.text.endswith(CONTINUED) for header in headers[1:])
+    assert len({header.text for header in headers}) == 1  # the same name, no "(segue)"
 
 
 def test_a_header_is_never_the_last_line_of_a_column() -> None:
