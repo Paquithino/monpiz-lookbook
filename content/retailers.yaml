@@ -49,7 +49,7 @@
       address: "Via Pradalago, 2, 38086 Madonna di Campiglio TN"
       at: [46.23, 10.83]
       phone: "0465 441339"
-      shop: "https://www.lorenzetti.com/it-IT/products/search?searchKey=mon%2Bpiz%2B"
+      shop: "https://www.lorenzetti.com/it-IT/products/search?searchKey=monpiz"
     - name: "Caneppele"
       address: "Via Gianantonio Manci, 80, 38122 Trento TN"
       at: [46.07, 11.12]
@@ -64,7 +64,7 @@
       address: "Strada Micurà de Rü, 48, 39036 San Cassiano BZ"
       at: [46.57, 11.93]
       phone: "0471 849554"
-      shop: "https://shop-lagazoi.it/search?q=mon+piz+"
+      shop: "https://shop-lagazoi.it/search?q=monpiz"
     - name: "Bulli e Pupe"
       address: "Piazza Dante Alighieri, 12, 38027 Malé TN"
       at: [46.35, 10.91]
