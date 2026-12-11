@@ -185,6 +185,7 @@ class Store(_Model):
     address: Text  # full postal address, or just the country for stores abroad
     phone: Text | None = None
     shop: Text | None = None  # URL of the store's online shop
+    maps: Text | None = None  # Google Maps link, when the one made from name and address is not right
     at: tuple[float, float] | None = None  # (latitude, longitude), to place the store on the map
 
     @property
@@ -201,6 +202,8 @@ class Store(_Model):
 
     @property
     def maps_url(self) -> str:
+        if self.maps:
+            return self.maps
         query = quote(f"{self.name} {self.address}")
         return f"https://www.google.com/maps/search/?api=1&query={query}"
 

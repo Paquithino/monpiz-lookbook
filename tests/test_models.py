@@ -41,3 +41,13 @@ def test_a_closeup_goes_with_one_master_photo() -> None:
     }
     with pytest.raises(ValidationError, match="foto master"):
         Product.model_validate(data)
+
+
+def test_a_store_can_carry_its_own_maps_link() -> None:
+    from monpiz_lookbook.models import Store
+
+    plain = Store(name="Due C", address="Via Cesura, 15, 23100 Sondrio")
+    assert plain.maps_url.startswith("https://www.google.com/maps/search/?api=1&query=Due%20C")
+    own = Store(name="Mengotti", address="Piazza Libertà, 38", maps="https://maps.example/mengotti")
+    assert own.maps_url == "https://maps.example/mengotti"
+    assert own.link == own.maps_url  # no shop: the name opens the map

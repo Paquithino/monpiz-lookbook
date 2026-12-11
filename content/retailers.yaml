@@ -42,6 +42,12 @@
       address: "Via Sant'Antonio da Padova, 19, 31029 Vittorio Veneto TV"
       at: [45.99, 12.3]
       phone: "0438 501401"
+    - name: "Mengotti"
+      address: "Piazza Libertà, 38, 36061 Bassano del Grappa VI"
+      at: [45.77, 11.73]
+      phone: "0424 523569"
+      shop: "https://mengotti-online.com/collections/vendors?q=MONPIZ"
+      maps: "https://www.google.com/maps/search/?api=1&query=Mengotti%20Calzature%20e%20Abbigliamento%20Piazza%20Libert%C3%A0%2C%2038%2C%2036061%20Bassano%20del%20Grappa%20VI"
 
 - region: Trentino-Alto Adige
   stores:

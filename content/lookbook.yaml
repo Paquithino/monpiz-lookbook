@@ -705,7 +705,7 @@ sections:
 #RIVENDITORI ##########################################################################################
 retailers:
    eyebrow: Dove trovarci
-   title: Una rete di 31 negozi.
+   title: Una rete di 32 negozi.
    intro: >-
     Scopri i nostri rivenditori autorizzati.
    source: retailers.yaml
