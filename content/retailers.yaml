@@ -127,9 +127,9 @@
 
 - region: Lombardia
   stores:
-    - name: "Abbigliamento La Stua"
-      address: "Via Luigi Einaudi, 5, 25030 Roncadelle BS"
-      at: [45.53, 10.15]
+    - name: "Abbigliamento La Stüa"
+      address: "Corso Trieste, 59, 25056 Ponte di Legno BS"
+      at: [46.26, 10.51]
       phone: "0364 91975"
     - name: "Bordoni 1962 Calzature"
       address: "Via Ezio Vanoni, 37, 23017 Morbegno SO"
